@@ -13,8 +13,8 @@ Windows와 macOS용 Sonolbot 보안강화 배포 패키지입니다.
   https://raw.githubusercontent.com/volition79/sonolbot-universal/main/SHA256SUMS.txt
 - 릴리스 페이지:
   https://github.com/volition79/sonolbot-universal/releases/latest
-- 현재 버전: `0.1.23`
-- 현재 zip SHA256: `e5f249e3576c19f88c657fb472dbe97b6ad37d6cd1e6960968e96975aaa1dcfd`
+- 현재 버전: `0.1.25`
+- 현재 zip SHA256: `718fed656666f65a3a6af9643e7b3605100ed5f6f7fd5b1e7d49e1f9b132ce12`
 
 이 저장소는 수동 최초 설치용 최신 패키지를 제공하는 곳입니다.
 설치 후 새 버전 확인과 업데이트는 Sonolbot 내부 업데이트 확인 기능을 사용하세요.
