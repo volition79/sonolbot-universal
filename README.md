@@ -19,6 +19,114 @@ Windows와 macOS용 Sonolbot 보안강화 배포 패키지입니다.
 이 저장소는 수동 최초 설치용 최신 패키지를 제공하는 곳입니다.
 설치 후 새 버전 확인과 업데이트는 Sonolbot 내부 업데이트 확인 기능을 사용하세요.
 
+## 설치 전 사전 요구사항
+
+Sonolbot은 Codex 또는 Claude Code를 내 컴퓨터에서 실행한 뒤 Telegram 봇과 연결하는 방식입니다.
+따라서 Sonolbot 압축파일을 실행하기 전에, Windows와 macOS에서 아래 준비를 먼저 끝내야 합니다.
+
+### Windows 사용자의 준비 순서
+
+Windows에서는 Sonolbot이 Windows 안의 Linux 환경인 **WSL/Ubuntu**를 사용합니다.
+처음 설치하는 컴퓨터라면 아래 순서대로 진행하세요.
+
+1. **WSL 설치 여부 확인**
+   - Windows 시작 메뉴에서 `PowerShell` 또는 `명령 프롬프트`를 엽니다.
+   - 아래 명령을 입력합니다.
+
+```powershell
+wsl --status
+```
+
+2. **WSL이 없으면 Ubuntu 설치**
+   - `wsl`을 찾을 수 없거나 Ubuntu가 없다면, PowerShell 또는 명령 프롬프트에서 아래 명령을 실행합니다.
+
+```powershell
+wsl --install -d Ubuntu
+```
+
+   - 설치가 끝난 뒤 재부팅을 요구하면 컴퓨터를 재부팅하세요.
+   - 재부팅 후 `Ubuntu` 앱을 처음 실행하면 사용자 이름과 비밀번호를 만들라는 화면이 나옵니다.
+   - 이 비밀번호는 화면에 표시되지 않는 것이 정상입니다. 입력 후 Enter를 누르세요.
+
+3. **Ubuntu 터미널 열기**
+   - Windows 시작 메뉴에서 `Ubuntu`를 실행합니다.
+   - 또는 PowerShell/명령 프롬프트에서 아래 명령을 입력합니다.
+
+```powershell
+wsl
+```
+
+4. **Ubuntu 안에 필요한 도구 설치**
+   - Ubuntu 터미널에서 아래 명령을 그대로 입력합니다.
+   - 중간에 비밀번호를 물으면 Ubuntu 처음 설정 때 만든 비밀번호를 입력하세요.
+
+```bash
+sudo apt-get update
+sudo apt-get install -y python3 python3-pip python3-venv nodejs npm tmux
+```
+
+   - `python3`, `python3-pip`, `python3-venv`는 Sonolbot의 WSL 런타임 준비에 필요합니다.
+   - `nodejs`, `npm`은 Codex/Claude Code 설치, 최신 버전 확인, 업데이트에 필요합니다.
+   - `tmux`는 Windows/WSL에서 Claude Code를 안정적으로 제어하는 데 필요합니다.
+
+5. **Codex 또는 Claude Code 설치와 로그인**
+   - Codex를 사용할 사람은 Ubuntu 터미널에서 `codex --version`이 동작해야 합니다.
+   - Claude Code를 사용할 사람은 Ubuntu 터미널에서 `claude`를 직접 실행해 로그인까지 완료해야 합니다.
+   - 둘 중 하나만 정상 설치/로그인되어도 Sonolbot을 사용할 수 있습니다.
+   - Claude Code는 npm이 아닌 방식으로 설치되어 있을 수도 있습니다. 중요한 기준은 Ubuntu 터미널에서 `claude`가 정상 실행되고 로그인되어 있는지입니다.
+
+6. **그 다음 Sonolbot 설치 진행**
+   - 위 준비가 끝난 뒤 `sonolbot_universal/windows-amd64/` 폴더에서 `1.사전점검.bat`부터 실행하세요.
+   - 사전점검에서 누락 항목이 나오면 안내된 항목을 먼저 설치한 뒤 다시 실행하세요.
+
+### macOS 사용자의 준비 순서
+
+macOS에서는 WSL을 사용하지 않고, Mac에 설치된 Codex 또는 Claude Code를 직접 사용합니다.
+
+1. **Terminal 앱 열기**
+   - Finder에서 `응용 프로그램 > 유틸리티 > 터미널`을 실행합니다.
+   - 또는 Spotlight에서 `Terminal`을 검색해 실행합니다.
+
+2. **Node.js/npm 설치 확인**
+   - 터미널에서 아래 명령을 입력합니다.
+
+```bash
+node --version
+npm --version
+```
+
+   - 둘 다 버전이 나오면 다음 단계로 넘어가면 됩니다.
+   - `command not found`가 나오면 Node.js를 설치해야 합니다.
+
+3. **Node.js/npm 설치**
+   - Homebrew를 사용하는 경우:
+
+```bash
+brew install node
+```
+
+   - Homebrew가 없다면 Node.js 공식 설치 프로그램을 사용해도 됩니다.
+   - 설치 후 터미널을 새로 열고 `node --version`, `npm --version`이 나오는지 다시 확인하세요.
+
+4. **Codex 또는 Claude Code 설치와 로그인**
+   - Codex를 사용할 사람은 터미널에서 `codex --version`이 동작해야 합니다.
+   - Claude Code를 사용할 사람은 터미널에서 `claude`를 직접 실행해 로그인까지 완료해야 합니다.
+   - 둘 중 하나만 정상 설치/로그인되어도 Sonolbot을 사용할 수 있습니다.
+
+5. **Python 안내**
+   - macOS에서 Sonolbot의 기본 Go 런타임 실행 자체에는 Python이 필수는 아닙니다.
+   - 다만 PDF, DOCX, XLSX 같은 문서 처리 스킬이나 일부 고급 스킬을 쓰면 Python이 필요할 수 있습니다.
+   - 그런 기능을 쓸 예정이라면 터미널에서 아래 명령이 동작하는지 확인하세요.
+
+```bash
+python3 --version
+```
+
+6. **그 다음 Sonolbot 설치 진행**
+   - Apple Silicon Mac은 `sonolbot_universal/macos-arm64/` 폴더를 사용하세요.
+   - Intel Mac은 `sonolbot_universal/macos-amd64/` 폴더를 사용하세요.
+   - 아래의 macOS 실행 방법에 따라 `.command` 파일을 순서대로 실행하면 됩니다.
+
 ## 설치 및 실행 순서
 
 압축을 푼 뒤 본인 컴퓨터에 맞는 하위 폴더에서 실행하세요.
