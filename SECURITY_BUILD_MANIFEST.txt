@@ -1,25 +1,15 @@
-Sonolbot universal security-hardened package
-Version: 0.1.25
-Created: 2026-06-24T09:31:06Z
+Sonolbot universal fresh installation
+Version: 0.1.29
+Tag: v0.1.29
 Binary mode: garble
 Server artifacts included: 0
 
-Package layout:
-- windows-amd64: obfuscated Windows console/panel plus obfuscated Linux WSL bridge.
-- macos-arm64: obfuscated macOS Apple Silicon console/panel.
-- macos-amd64: obfuscated macOS Intel console/panel.
+Target binaries (SHA256):
+23467eddf4d93c785cee48872994127d508f5037b433d37d6efa6f1e3dd97752  macos-amd64/Sonolbot/sonolbot-go-client/sonolbot-client
+23467eddf4d93c785cee48872994127d508f5037b433d37d6efa6f1e3dd97752  macos-amd64/Sonolbot/sonolbot-go-client/sonolbot-control-panel
+d1cd3bc8f0ed8e91001b43c884fd21cdd54263bdfb9290b8eeac43bfc9a66fee  macos-arm64/Sonolbot/sonolbot-go-client/sonolbot-client
+d1cd3bc8f0ed8e91001b43c884fd21cdd54263bdfb9290b8eeac43bfc9a66fee  macos-arm64/Sonolbot/sonolbot-go-client/sonolbot-control-panel
+1040da58bc164ee82a17b919e7a9e2fc653af5aed4abca279b9b026032c478bf  windows-amd64/Sonolbot/sonolbot-go-client/sonolbot-client.exe
+8bb36a5aacc926501fed721c2d2b746d31ae3da032d301b9f3940b793a7a83f9  windows-amd64/Sonolbot/sonolbot-go-client/sonolbot-control-panel.exe
 
-Component SHA256:
-9af177829c4165b8fe80ae656da48a1f1e3a83c5779f7c7dbaf154e90ba83fdd  windows-amd64/sonolbot-go-client/sonolbot-client.exe
-11c72439530cbe0aa6844cef0be5971587ba424afcd613fc562890ab0104d673  windows-amd64/sonolbot-go-client/sonolbot-control-panel.exe
-7ddd1ce03fb8b40fc31611ebfe2bfcfaf4950449cf17bbb4c7ffcbcb3748cd89  windows-amd64/sonolbot-go-client/sonolbot-client-linux-amd64
-7ddd1ce03fb8b40fc31611ebfe2bfcfaf4950449cf17bbb4c7ffcbcb3748cd89  windows-amd64/sonolbot-go-client/sonolbot-client-linux-amd64-0.1.25
-14ad674714ca48954d008c7d921656f2934d7af18aba72210c6366073d0b7abc  macos-arm64/sonolbot-go-client/sonolbot-client
-14ad674714ca48954d008c7d921656f2934d7af18aba72210c6366073d0b7abc  macos-arm64/sonolbot-go-client/sonolbot-control-panel
-41b3222dce021baf6a2654dc3280665fcad6477b0dab92db984a03cfb2c8b1f7  macos-amd64/sonolbot-go-client/sonolbot-client
-41b3222dce021baf6a2654dc3280665fcad6477b0dab92db984a03cfb2c8b1f7  macos-amd64/sonolbot-go-client/sonolbot-control-panel
-
-Notes:
-- This package excludes local secrets, bot config, runtime state, logs, tasks, developer-only docs, codemap output, and server artifact staging.
-- macOS notarization is not applied. Use the README quarantine guidance for internal/small-user distribution.
-- Windows and Linux/WSL version output for obfuscated binaries should be verified on matching hosts before server activation.
+SHA256: 8c647cc61bc989d7b00ea88c719967b709845056b6f56560af4f9e20e0639ae9  sonolbot_universal.zip
