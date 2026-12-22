@@ -5,11 +5,11 @@ Binary mode: garble
 Server artifacts included: 0
 
 Target binaries (SHA256):
-23467eddf4d93c785cee48872994127d508f5037b433d37d6efa6f1e3dd97752  macos-amd64/Sonolbot/sonolbot-go-client/sonolbot-client
-23467eddf4d93c785cee48872994127d508f5037b433d37d6efa6f1e3dd97752  macos-amd64/Sonolbot/sonolbot-go-client/sonolbot-control-panel
-d1cd3bc8f0ed8e91001b43c884fd21cdd54263bdfb9290b8eeac43bfc9a66fee  macos-arm64/Sonolbot/sonolbot-go-client/sonolbot-client
-d1cd3bc8f0ed8e91001b43c884fd21cdd54263bdfb9290b8eeac43bfc9a66fee  macos-arm64/Sonolbot/sonolbot-go-client/sonolbot-control-panel
-1040da58bc164ee82a17b919e7a9e2fc653af5aed4abca279b9b026032c478bf  windows-amd64/Sonolbot/sonolbot-go-client/sonolbot-client.exe
-8bb36a5aacc926501fed721c2d2b746d31ae3da032d301b9f3940b793a7a83f9  windows-amd64/Sonolbot/sonolbot-go-client/sonolbot-control-panel.exe
+38aa75cb765df3b2fd5dda96b6c03fc5a1d37fb9e5ea1ff7fcb71092a1e6cb7d  macos-amd64/Sonolbot/sonolbot-go-client/sonolbot-client
+38aa75cb765df3b2fd5dda96b6c03fc5a1d37fb9e5ea1ff7fcb71092a1e6cb7d  macos-amd64/Sonolbot/sonolbot-go-client/sonolbot-control-panel
+a0338a5c1ac07b4930ada5ceb8077a1495ceceb8a5fe0eafb24ea6fdc3e9dbb1  macos-arm64/Sonolbot/sonolbot-go-client/sonolbot-client
+a0338a5c1ac07b4930ada5ceb8077a1495ceceb8a5fe0eafb24ea6fdc3e9dbb1  macos-arm64/Sonolbot/sonolbot-go-client/sonolbot-control-panel
+ef3efc5fc55eeda63a279fa21b5ed8297e934fc77e7886c691054a222a2b8052  windows-amd64/Sonolbot/sonolbot-go-client/sonolbot-client.exe
+61f60bdf333b72e0e1a2604e3cc7b0b6df292733debecf33aa00a5d477df5feb  windows-amd64/Sonolbot/sonolbot-go-client/sonolbot-control-panel.exe
 
-SHA256: 8c647cc61bc989d7b00ea88c719967b709845056b6f56560af4f9e20e0639ae9  sonolbot_universal.zip
+SHA256: 7e18e40dc92f783c843a77be2316ebc88dbe9d46f5616867b7b00142cca88d1f  sonolbot_universal.zip
