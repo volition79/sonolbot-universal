@@ -21,9 +21,9 @@ GitHub 안내 페이지에서 **전체 설치본 받기**를 누르거나 [공�
 **Mac에서 한 번에 실행하기**
 
 1. Finder에서 ZIP을 두 번 클릭해 압축을 모두 풀고 `sonolbot_universal` 폴더를 여세요.
-2. 왼쪽 위 ** → 이 Mac에 관하여**를 확인하세요. ‘칩’이 Apple M 시리즈면 `macos-arm64`, ‘프로세서’가 Intel이면 `macos-amd64`를 선택하세요.
+2. 왼쪽 위 ** → 이 Mac에 관하여**를 여세요. **칩** 항목이 보이면 `macos-arm64` 폴더를, **프로세서** 항목에 Intel이 표시되면 `macos-amd64` 폴더를 선택하세요.
 3. 선택한 **폴더 아이콘을 오른쪽 클릭**하고 **서비스 → 폴더에서 새로운 터미널 열기**를 누르세요. 트랙패드에서는 두 손가락으로 클릭해도 됩니다.
-4. 아래 **한 줄 전체를 복사**해 열린 터미널에 **⌘V**로 붙여 넣고 **Return(Enter)**을 누르세요. 두 종류의 Mac에서 같은 명령을 사용합니다.
+4. 아래 **한 줄 전체를 복사**해 열린 터미널에 **⌘V**로 붙여 넣고 **Return**(Enter) 키를 누르세요. 두 종류의 Mac에서 같은 명령을 사용합니다.
 
 공식 ZIP을 푼 폴더에서만 실행하세요. 이 명령은 내 계정에 필요한 파일 5개의 실행 권한을 부여한 뒤 컨트롤 패널을 엽니다.
 
@@ -31,7 +31,16 @@ GitHub 안내 페이지에서 **전체 설치본 받기**를 누르거나 [공�
 /bin/chmod u+x "./1.컨트롤패널실행.command" "./Sonolbot/6.컨트롤패널.command" "./Sonolbot/scripts/run_go_client.sh" "./Sonolbot/sonolbot-go-client/sonolbot-client" "./Sonolbot/sonolbot-go-client/sonolbot-control-panel" && "./1.컨트롤패널실행.command"
 ```
 
-터미널 메뉴가 보이지 않거나 보안 경고가 뜨면 [Mac에서 열리지 않을 때](#mac에서-열리지-않을-때)를 확인하세요.
+> **‘개발자를 확인할 수 없음’ 경고가 뜨나요?**
+>
+> [공식 ZIP과 일치하는지 확인](#mac에서-열리지-않을-때)하고 개발자 확인 경고만 뜰 때 아래 단계를 따르세요. **파일 손상이나 악성코드 감지 경고가 뜨면 실행을 중단하세요.**
+>
+> 1. 화면 왼쪽 위 ** → 시스템 설정**을 여세요.
+> 2. **개인정보 보호 및 보안**을 누르고 아래로 스크롤하세요.
+> 3. 차단된 파일 이름이 방금 실행한 파일과 같으면 **그래도 열기**를 누르세요.
+> 4. 확인 창이 다시 뜨면 **열기**를 누르세요.
+
+터미널 메뉴나 **그래도 열기** 버튼이 보이지 않으면 [Mac에서 열리지 않을 때](#mac에서-열리지-않을-때)를 확인하세요.
 
 **처음 언어를 묻는 창**이 보이면 한국어는 `1`, 영어는 `2`를 입력하고 Enter를 누르세요. **Sonolbot Control Panel** 창이 보이면 첫 단계가 끝났습니다. 실행 파일과 옆의 `Sonolbot` 폴더는 항상 함께 두세요. 이 폴더에 설정과 작업이 저장됩니다.
 
@@ -154,7 +163,7 @@ Choose **Download** on the GitHub guide or open [the official release](https://g
 **Mac — open the panel from Terminal**
 
 1. In Finder, double-click the ZIP to extract it, then open `sonolbot_universal`.
-2. Check **Apple menu → About This Mac**. Select `macos-arm64` for an Apple M-series chip or `macos-amd64` for an Intel processor.
+2. Open **Apple menu → About This Mac**. If you see **Chip**, select `macos-arm64`. If **Processor** shows Intel, select `macos-amd64`.
 3. **Right-click the folder itself** and choose **Services → New Terminal at Folder**. On a trackpad, you can use a two-finger click.
 4. **Copy the entire line below**, paste it into that Terminal window with **⌘V**, then press **Return**. The command is the same for both Macs.
 
@@ -164,7 +173,16 @@ Run this only in the folder extracted from the official ZIP. It gives your accou
 /bin/chmod u+x "./1.컨트롤패널실행.command" "./Sonolbot/6.컨트롤패널.command" "./Sonolbot/scripts/run_go_client.sh" "./Sonolbot/sonolbot-go-client/sonolbot-client" "./Sonolbot/sonolbot-go-client/sonolbot-control-panel" && "./1.컨트롤패널실행.command"
 ```
 
-If the menu is missing or you see a security warning, see [If your Mac blocks the launch](#if-your-mac-blocks-the-launch).
+> **Does your Mac say the developer cannot be verified?**
+>
+> [Verify the official ZIP](#if-your-mac-blocks-the-launch) and follow these steps only if developer verification is the sole warning. **Stop if your Mac reports damage or detects malware.**
+>
+> 1. Open **Apple menu → System Settings**.
+> 2. Select **Privacy & Security** and scroll down.
+> 3. Check that the blocked file matches the one you just tried to open, then click **Open Anyway**.
+> 4. When the confirmation appears, click **Open**.
+
+If you cannot find the Terminal menu or **Open Anyway**, see [If your Mac blocks the launch](#if-your-mac-blocks-the-launch).
 
 At the language prompt, type `2` for English or `1` for Korean and press Enter. Look for **Sonolbot Control Panel**. Keep the launcher beside its `Sonolbot` folder, which stores settings and tasks. Some panel labels appear in Korean even when you select English.
 
