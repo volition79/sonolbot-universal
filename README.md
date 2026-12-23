@@ -45,6 +45,14 @@ GitHub 안내 페이지에서 **전체 설치본 받기**를 누르거나 [공�
 
 4. 모델 목록이 비어 있으면 **운영/로그** 탭에서 **Codex / Rewriter** 또는 **Claude Code**를 고르고 **모델 목록 새로고침**을 누르세요. 준비 상태가 불분명할 때는 해당 AI 옆의 **진단 및 복구 → 문제 탐지하기**부터 확인하세요.
 
+### Claude Code와 Codex 함께 사용하기 (선택)
+
+Claude Code와 Codex를 모두 설치하고 각각 로그인해 두면 **두 AI를 동시에 사용할 수 있습니다.** 텔레그램 봇을 연결한 뒤에는 같은 작업(TASK)에서도 단계에 따라 모델을 바꿔 가며 진행할 수 있습니다.
+
+- **Opus로 계획하고 GPT로 실행하기** — Claude Code의 Opus 계열 모델로 **플랜 모드**에서 개발 계획을 세우세요. 계획을 검토한 뒤 **이 계획대로 실행**을 누르고, 실행 모델로 Codex의 GPT 계열 모델을 고른 다음 추론 수준을 선택하면 GPT가 그 계획에 따라 개발을 진행합니다.
+
+- **Opus 사용량을 다 쓰면 GPT로 이어가기** — Opus로 개발하다가 사용 한도에 도달하면 텔레그램에서 **Mini App 열기 → 모델 변경 → Codex의 GPT 계열 모델 선택 → 봇 기본값과 현재 TASK에 적용**을 누르세요. 채팅에서 변경 완료를 확인한 뒤 같은 TASK에 “지금까지 작업한 내용을 확인하고 남은 개발을 이어서 진행해 줘”라고 보내세요.
+
 ## 3. 텔레그램에서 내 봇 만들기
 
 1. 휴대폰이나 컴퓨터의 텔레그램에서 공식 [@BotFather](https://t.me/BotFather)를 엽니다. 주소와 인증 표시를 확인하고 **시작**을 누르세요.
@@ -169,6 +177,14 @@ At the language prompt, type `2` for English or `1` for Korean and press Enter. 
 3. If sign-in is required, use **Codex 로그인** or **Claude Code 로그인** in that row. Open the browser sign-in link if prompted. Finish in the provider’s browser window and return to the panel. Click **상태 다시 확인** (Check again) if offered.
 
 4. For an empty model list, go to **Operations / Logs → Codex / Rewriter** or **Claude Code** and select **모델 목록 새로고침** (Refresh model list). For help use **진단 및 복구 → 문제 탐지하기** (Troubleshooting → Check for problems).
+
+### Using Claude Code and Codex together (optional)
+
+Install both Claude Code and Codex and sign in to each to **keep both AI providers available at the same time**. Once you connect your Telegram bot, you can switch models between stages of the same TASK.
+
+- **Plan with Opus and build with GPT.** Use an Opus model in Claude Code’s **Plan mode** to draft a development plan. Review it, choose **이 계획대로 실행** (Execute this plan), select a GPT model from Codex and choose a reasoning level. GPT can then implement the plan.
+
+- **Continue with GPT if you reach your Opus usage limit.** In Telegram, choose **Open Mini App → Change model**, select a GPT model from Codex and tap **Apply to bot default and current TASK**. Once the bot confirms the change in chat, send a message in the same TASK, such as “Review the work so far and continue with the remaining development.”
 
 ## 3. Create a bot in Telegram
 
