@@ -33,14 +33,12 @@ GitHub 안내 페이지에서 **전체 설치본 받기**를 누르거나 [공�
 
 > **‘개발자를 확인할 수 없음’ 경고가 뜨나요?**
 >
-> [공식 ZIP과 일치하는지 확인](#mac에서-열리지-않을-때)하고 개발자 확인 경고만 뜰 때 아래 단계를 따르세요. **파일 손상이나 악성코드 감지 경고가 뜨면 실행을 중단하세요.**
+> 공식 ZIP과 일치하는지 확인하고 개발자 확인 경고만 뜰 때 아래 단계를 따르세요. **파일 손상이나 악성코드 감지 경고가 뜨면 실행을 중단하세요.**
 >
 > 1. 화면 왼쪽 위 ** → 시스템 설정**을 여세요.
 > 2. **개인정보 보호 및 보안**을 누르고 아래로 스크롤하세요.
 > 3. 차단된 파일 이름이 방금 실행한 파일과 같으면 **그래도 열기**를 누르세요.
 > 4. 확인 창이 다시 뜨면 **열기**를 누르세요.
-
-터미널 메뉴나 **그래도 열기** 버튼이 보이지 않으면 [Mac에서 열리지 않을 때](#mac에서-열리지-않을-때)를 확인하세요.
 
 **처음 언어를 묻는 창**이 보이면 한국어는 `1`, 영어는 `2`를 입력하고 Enter를 누르세요. **Sonolbot Control Panel** 창이 보이면 첫 단계가 끝났습니다. 실행 파일과 옆의 `Sonolbot` 폴더는 항상 함께 두세요. 이 폴더에 설정과 작업이 저장됩니다.
 
@@ -118,18 +116,6 @@ Claude Code와 Codex를 모두 설치하고 각각 로그인해 두면 **두 AI�
 
 휴대폰에서 계속 사용하려면 컴퓨터가 켜져 있고 잠자기 상태가 아니어야 합니다. 인터넷 연결과 서비스 실행 상태도 유지하세요. 사용을 멈출 때는 진행 중인 작업을 마치고 패널 위쪽 **중지**를 누릅니다. 다시 사용할 때는 같은 폴더에서 패널을 열고 **시작**을 누르세요.
 
-## Mac에서 열리지 않을 때
-
-**터미널 메뉴가 안 보이면** ⌘Space를 눌러 ‘터미널’을 검색해 여세요. `cd`를 입력하고 한 칸 띄운 뒤, 선택한 `macos-arm64` 또는 `macos-amd64` 폴더를 터미널 창에 끌어다 놓고 Return을 누르세요. 폴더 이동에 성공하면 위의 실행 명령을 붙여 넣고 Return을 누르세요.
-
-**파일이 없거나 실행 권한 오류가 나면** `1.컨트롤패널실행.command`와 `Sonolbot` 폴더가 나란히 있는지 확인하세요. 파일이 빠졌다면 공식 ZIP을 Finder로 새 로컬 폴더에 전부 다시 푸세요. 권한 변경이 거부되면 중단하고 같은 위치의 `2.실행이안될때.txt`를 확인하세요.
-
-**개발자를 확인할 수 없다고 나오면** 이 Mac 배포본은 Apple Developer ID 서명과 공증을 받지 않았습니다. 공식 배포 주소와 ZIP의 SHA-256이 맞는지 먼저 확인하세요. 터미널에서 `shasum -a 256`을 입력하고 마지막에 공백 한 칸을 둔 뒤 다운로드한 ZIP을 창으로 끌어다 놓고 Enter를 누릅니다. 처음 64자리가 GitHub 안내 페이지의 SHA-256 또는 같은 배포의 `SHA256SUMS.txt`와 일치해야 합니다.
-
-출처를 신뢰하고 파일이 일치하며 개발자 확인만 차단된 경우, 열기를 시도한 뒤 ** → 시스템 설정 → 개인정보 보호 및 보안**에서 해당 파일 이름 옆 **그래도 열기**가 제공되면 이름을 다시 확인하고 승인합니다. 다른 실행 파일 경고가 이어질 수 있습니다. 버튼이 없거나 회사에서 제한했다면 관리자에게 문의하세요. [Apple의 보안 경고 안내](https://support.apple.com/ko-kr/guide/mac-help/mh40616/mac)
-
-**손상, 악성코드, 체크섬 불일치, 출처 불명** 중 하나라도 해당하면 실행을 중단하세요. 폴더 전체의 보안 설정을 풀거나 Mac 보안 기능을 끄지 마세요.
-
 ## 막힌 단계부터 확인하기
 
 - **등록이 회색**이면 토큰을 전부 붙여 넣었는지 확인하고 provider를 선택한 다음 **토큰 검증**을 다시 누르세요.
@@ -175,14 +161,12 @@ Run this only in the folder extracted from the official ZIP. It gives your accou
 
 > **Does your Mac say the developer cannot be verified?**
 >
-> [Verify the official ZIP](#if-your-mac-blocks-the-launch) and follow these steps only if developer verification is the sole warning. **Stop if your Mac reports damage or detects malware.**
+> Verify the official ZIP and follow these steps only if developer verification is the sole warning. **Stop if your Mac reports damage or detects malware.**
 >
 > 1. Open **Apple menu → System Settings**.
 > 2. Select **Privacy & Security** and scroll down.
 > 3. Check that the blocked file matches the one you just tried to open, then click **Open Anyway**.
 > 4. When the confirmation appears, click **Open**.
-
-If you cannot find the Terminal menu or **Open Anyway**, see [If your Mac blocks the launch](#if-your-mac-blocks-the-launch).
 
 At the language prompt, type `2` for English or `1` for Korean and press Enter. Look for **Sonolbot Control Panel**. Keep the launcher beside its `Sonolbot` folder, which stores settings and tasks. Some panel labels appear in Korean even when you select English.
 
@@ -257,18 +241,6 @@ Your user ID identifies the person sending messages. Using a phone number, `@use
 ## Everyday use
 
 Continue in the same chat for follow-up questions. A TASK groups a conversation with its work files. Use **Start a new TASK** for a separate job and **Continue an existing TASK** to return to earlier work. Keep your computer awake and online with the service running. To pause, finish your tasks and click **Stop** in the panel. Reopen the same launcher and click **Start** next time.
-
-## If your Mac blocks the launch
-
-**If the Terminal menu is missing**, press ⌘Space, search for Terminal and open it. Type `cd` followed by a space, drag the `macos-arm64` or `macos-amd64` folder into the window and press Return. Once the folder change succeeds, paste the command above and press Return.
-
-**For a missing file or a permission error**, check that `1.컨트롤패널실행.command` and the `Sonolbot` folder are side by side. If files are missing, extract the entire official ZIP again in Finder into a fresh local folder. If permission changes are denied, stop and check `2.실행이안될때.txt` beside the launcher.
-
-This Mac distribution has no Apple Developer ID signature or notarization. For an unidentified developer warning, check the official download address and the SHA-256 first. Type `shasum -a 256` followed by a space in Terminal, drag the original ZIP into the window and press Return. Compare all 64 characters with the checksum on GitHub or the release’s `SHA256SUMS.txt`.
-
-If the download is trusted and verified and the only issue is developer identification, try opening it, then look under **Apple menu → System Settings → Privacy & Security**. Choose **Open Anyway** only for that exact file if the option is available. Additional components can prompt separately. On a managed Mac, ask the administrator if blocked. [Apple’s guidance](https://support.apple.com/guide/mac-help/mh40616/mac)
-
-Stop if the file is damaged, flagged as malicious, from an unknown source or has a mismatched checksum. Keep system security protections enabled.
 
 ## Troubleshooting
 
