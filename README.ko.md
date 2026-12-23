@@ -14,14 +14,24 @@ SHA-256: 7e18e40dc92f783c843a77be2316ebc88dbe9d46f5616867b7b00142cca88d1f
 
 GitHub 안내 페이지에서 **전체 설치본 받기**를 누르거나 [공식 배포 페이지](https://github.com/volition79/sonolbot-universal/releases/tag/v0.1.29)의 Assets에서 **sonolbot_universal.zip**을 받으세요. 초록색 Code 메뉴와 Source code는 설치용 파일이 아닙니다.
 
-다운로드한 ZIP을 전부 풀고 `sonolbot_universal` 폴더를 여세요. 아래에서 내 컴퓨터에 맞는 **한 줄만** 따라가면 됩니다.
-- **Windows 64비트(x64)** `windows-amd64/컨트롤패널실행.bat`
-- **Mac Apple Silicon** `macos-arm64/1.컨트롤패널실행.command`
-- **Mac Intel** `macos-amd64/1.컨트롤패널실행.command`
+내 컴퓨터에 맞는 방법으로 압축을 풀고 컨트롤 패널을 여세요.
 
-**Windows** 파일 탐색기에서 ZIP을 오른쪽 클릭하고 **모두 압축 풀기**를 선택합니다. 내 계정으로 파일을 저장할 수 있는 로컬 폴더를 고르세요. `windows-amd64` 안의 `컨트롤패널실행.bat`를 두 번 클릭합니다. 확장자가 숨겨져 있으면 이름이 ‘컨트롤패널실행’으로 보일 수 있습니다. 0.1.29는 Windows Native 전용입니다. WSL과 Ubuntu를 준비할 필요가 없습니다.
+**Windows 64비트(x64)** 파일 탐색기에서 ZIP을 오른쪽 클릭하고 **모두 압축 풀기**를 선택합니다. 내 계정으로 파일을 저장할 수 있는 로컬 폴더를 고르세요. `sonolbot_universal` → `windows-amd64` 안의 `컨트롤패널실행.bat`를 두 번 클릭합니다. 확장자가 숨겨져 있으면 이름이 ‘컨트롤패널실행’으로 보일 수 있습니다. 0.1.29는 Windows Native 전용입니다. WSL과 Ubuntu를 준비할 필요가 없습니다.
 
-**Mac** 왼쪽 위  → **이 Mac에 관하여**에서 ‘칩’이 Apple M 시리즈면 Apple Silicon, ‘프로세서’가 Intel이면 Intel용 폴더를 고릅니다. Finder에서 ZIP을 두 번 클릭해 전부 푼 다음 위의 `1.컨트롤패널실행.command`를 두 번 클릭하세요. 터미널 창이 열리는 것은 정상입니다. 평소에 따로 입력할 설치 명령은 없습니다. 보안 경고나 권한 오류가 나오면 아래 ‘Mac에서 열리지 않을 때’를 먼저 읽으세요.
+**Mac에서 한 번에 실행하기**
+
+1. Finder에서 ZIP을 두 번 클릭해 압축을 모두 풀고 `sonolbot_universal` 폴더를 여세요.
+2. 왼쪽 위 ** → 이 Mac에 관하여**를 확인하세요. ‘칩’이 Apple M 시리즈면 `macos-arm64`, ‘프로세서’가 Intel이면 `macos-amd64`를 선택하세요.
+3. 선택한 **폴더 아이콘을 오른쪽 클릭**하고 **서비스 → 폴더에서 새로운 터미널 열기**를 누르세요. 트랙패드에서는 두 손가락으로 클릭해도 됩니다.
+4. 아래 **한 줄 전체를 복사**해 열린 터미널에 **⌘V**로 붙여 넣고 **Return(Enter)**을 누르세요. 두 종류의 Mac에서 같은 명령을 사용합니다.
+
+공식 ZIP을 푼 폴더에서만 실행하세요. 이 명령은 내 계정에 필요한 파일 5개의 실행 권한을 부여한 뒤 컨트롤 패널을 엽니다.
+
+```sh
+/bin/chmod u+x "./1.컨트롤패널실행.command" "./Sonolbot/6.컨트롤패널.command" "./Sonolbot/scripts/run_go_client.sh" "./Sonolbot/sonolbot-go-client/sonolbot-client" "./Sonolbot/sonolbot-go-client/sonolbot-control-panel" && "./1.컨트롤패널실행.command"
+```
+
+터미널 메뉴가 보이지 않거나 보안 경고가 뜨면 [Mac에서 열리지 않을 때](#mac에서-열리지-않을-때)를 확인하세요.
 
 **처음 언어를 묻는 창**이 보이면 한국어는 `1`, 영어는 `2`를 입력하고 Enter를 누르세요. **Sonolbot Control Panel** 창이 보이면 첫 단계가 끝났습니다. 실행 파일과 옆의 `Sonolbot` 폴더는 항상 함께 두세요. 이 폴더에 설정과 작업이 저장됩니다.
 
@@ -93,7 +103,9 @@ GitHub 안내 페이지에서 **전체 설치본 받기**를 누르거나 [공�
 
 ## Mac에서 열리지 않을 때
 
-**실행 권한이 없다고 나오면** ZIP 안에서 파일 하나만 꺼냈는지 먼저 확인하세요. 공식 ZIP을 Finder로 새 로컬 폴더에 전부 다시 푸세요. `Sonolbot` 폴더 옆에 있는 실행 파일을 여세요. 자세한 내용은 같은 위치의 `2.실행이안될때.txt`에 있습니다.
+**터미널 메뉴가 안 보이면** ⌘Space를 눌러 ‘터미널’을 검색해 여세요. `cd`를 입력하고 한 칸 띄운 뒤, 선택한 `macos-arm64` 또는 `macos-amd64` 폴더를 터미널 창에 끌어다 놓고 Return을 누르세요. 폴더 이동에 성공하면 위의 실행 명령을 붙여 넣고 Return을 누르세요.
+
+**파일이 없거나 실행 권한 오류가 나면** `1.컨트롤패널실행.command`와 `Sonolbot` 폴더가 나란히 있는지 확인하세요. 파일이 빠졌다면 공식 ZIP을 Finder로 새 로컬 폴더에 전부 다시 푸세요. 권한 변경이 거부되면 중단하고 같은 위치의 `2.실행이안될때.txt`를 확인하세요.
 
 **개발자를 확인할 수 없다고 나오면** 이 Mac 배포본은 Apple Developer ID 서명과 공증을 받지 않았습니다. 공식 배포 주소와 ZIP의 SHA-256이 맞는지 먼저 확인하세요. 터미널에서 `shasum -a 256`을 입력하고 마지막에 공백 한 칸을 둔 뒤 다운로드한 ZIP을 창으로 끌어다 놓고 Enter를 누릅니다. 처음 64자리가 GitHub 안내 페이지의 SHA-256 또는 같은 배포의 `SHA256SUMS.txt`와 일치해야 합니다.
 
