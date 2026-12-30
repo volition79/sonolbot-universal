@@ -12,10 +12,10 @@ SHA-256: 7e18e40dc92f783c843a77be2316ebc88dbe9d46f5616867b7b00142cca88d1f
 
 ### 개인정보 및 사용 통계
 
-소놀봇은 **서비스 규모를 파악하기 위해 활성 사용자 수만 추정합니다.**
+소놀봇은 서비스 이용 규모를 파악하기 위해 **컨트롤 패널 시작 요청이 정상 처리된 건수만** 날짜별로 집계합니다. 같은 기기에서 여러 번 실행하면 각각 집계됩니다.
 
-- 지원 정식판에서 공유가 켜져 있고 서버가 수신을 지원하면, 실제 작업 후 기기에서 중복을 거른 인원 증가분·날짜·일회용 전송 번호를 자동으로 보냅니다. **운영/로그 → 사용 통계**에서 끌 수 있습니다.
-- 통계에는 대화 내용, 사용자 ID, IP 주소, AI 작업시간이 포함되지 않습니다. Cloudflare 접속 로그에는 IP 주소·시각·요청 경로가 남을 수 있습니다.
+- 이 통계에는 대화 내용, 사용자 ID, IP 주소, 작업시간을 저장하지 않습니다. Cloudflare 접속 로그에는 IP 주소·시각·요청 경로가 남을 수 있습니다.
+- 해당 설정을 지원하는 버전에서는 **운영/로그 → 사용 통계**에서 시작 요청을 끌 수 있습니다.
 
 ## 1. 내 컴퓨터에서 컨트롤 패널 열기
 
@@ -149,10 +149,10 @@ Sonolbot connects a private Telegram chat to Codex or Claude Code on your comput
 
 ### Privacy and usage statistics
 
-Sonolbot estimates **how many people actively use the service** solely to measure its reach.
+To measure usage, Sonolbot counts **successful control panel startup requests** by day. Repeated starts on the same device count separately.
 
-- On supported releases, when sharing and server reception are enabled, your device automatically sends changes in active user counts after actual work, along with a date and a one-time batch ID. It filters out duplicates locally. Turn sharing off under **Operations / Logs → Usage statistics**.
-- Statistics exclude messages, user IDs, IP addresses and AI work time. Cloudflare may log IP addresses, request times and request paths.
+- These totals contain no messages, user IDs, IP addresses or work durations. Cloudflare access logs may include IP addresses, request times and paths.
+- On versions with this setting, you can disable startup requests under **Operations / Logs → Usage statistics**.
 
 ## 1. Open the control panel
 
