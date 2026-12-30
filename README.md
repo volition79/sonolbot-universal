@@ -10,6 +10,13 @@ SHA-256: 7e18e40dc92f783c843a77be2316ebc88dbe9d46f5616867b7b00142cca88d1f
 
 **(기존 사용중이고 업데이트 하려는 경우)**  컨트롤 패널의 **업데이트 확인**을 눌러, 버전 목록을 불러오세요. **0.1.29 → 설치 파일 받기 → 적용**을 선택하면 업데이트됩니다.
 
+### 개인정보 및 사용 통계
+
+소놀봇은 **전체 활성 사용자 수를 추정해 서비스 규모를 파악하는 데만** 사용 통계를 활용합니다.
+
+- 지원 버전은 사용자 수 추정치와 AI 작업시간 합계를 전송할 수 있습니다. 공유는 **운영/로그 → 사용 통계**에서 끌 수 있습니다.
+- 통계에 대화 내용, 사용자 ID, IP 주소는 포함되지 않습니다. Cloudflare 접속 로그에는 IP 주소, 접속 시각, 요청 경로 등이 남을 수 있습니다.
+
 ## 1. 내 컴퓨터에서 컨트롤 패널 열기
 
 GitHub 안내 페이지에서 **전체 설치본 받기**를 누르거나 [공식 배포 페이지](https://github.com/volition79/sonolbot-universal/releases/tag/v0.1.29)의 Assets에서 **sonolbot_universal.zip**을 받으세요. 초록색 Code 메뉴와 Source code는 설치용 파일이 아닙니다.
@@ -139,6 +146,13 @@ Sonolbot connects a private Telegram chat to Codex or Claude Code on your comput
 **You will need** a Telegram account, a Windows x64 PC or Mac, and access to one AI provider. You can open the panel before signing in to either provider. Install only the one you intend to use.
 
 **Already running Sonolbot?** Finish current work. Open the original panel, choose **업데이트 확인** (Check for updates) and load the version list. Choose **0.1.29 → 설치 파일 받기 → 적용** to download and apply it. The panel closes briefly and reopens. If the earlier 0.1.29 could list Codex models but could not find the Windows launcher, you can select 0.1.29 again. Keep your existing installation folder intact.
+
+### Privacy and usage statistics
+
+Sonolbot uses these statistics **only to estimate how many people actively use the service**.
+
+- Supported versions may send estimated user counts and total AI work time. You can turn off sharing under **Operations / Logs → Usage statistics**.
+- Statistics exclude messages, user IDs and IP addresses. Cloudflare may log IP addresses, request times and request paths.
 
 ## 1. Open the control panel
 
