@@ -10,12 +10,9 @@ SHA-256: 7e18e40dc92f783c843a77be2316ebc88dbe9d46f5616867b7b00142cca88d1f
 
 **(기존 사용중이고 업데이트 하려는 경우)**  컨트롤 패널의 **업데이트 확인**을 눌러, 버전 목록을 불러오세요. **0.1.29 → 설치 파일 받기 → 적용**을 선택하면 업데이트됩니다.
 
-### 개인정보 및 사용 통계
+### 사용 통계
 
-소놀봇은 서비스 이용 규모를 파악하기 위해 **컨트롤 패널 시작 요청이 정상 처리된 건수만** 날짜별로 집계합니다. 같은 기기에서 여러 번 실행하면 각각 집계됩니다.
-
-- 이 통계에는 대화 내용, 사용자 ID, IP 주소, 작업시간을 저장하지 않습니다. Cloudflare 접속 로그에는 IP 주소·시각·요청 경로가 남을 수 있습니다.
-- 해당 설정을 지원하는 버전에서는 **운영/로그 → 사용 통계**에서 시작 요청을 끌 수 있습니다.
+서비스 규모 파악을 위해 컨트롤 패널 시작 요청 건수만 집계합니다. 통계에는 개인 식별 정보를 저장하지 않습니다. Cloudflare 접속 로그에는 IP 주소 등이 기록될 수 있습니다. 지원 버전에서는 설정에서 전송을 끌 수 있습니다.
 
 ## 1. 내 컴퓨터에서 컨트롤 패널 열기
 
@@ -147,12 +144,9 @@ Sonolbot connects a private Telegram chat to Codex or Claude Code on your comput
 
 **Already running Sonolbot?** Finish current work. Open the original panel, choose **업데이트 확인** (Check for updates) and load the version list. Choose **0.1.29 → 설치 파일 받기 → 적용** to download and apply it. The panel closes briefly and reopens. If the earlier 0.1.29 could list Codex models but could not find the Windows launcher, you can select 0.1.29 again. Keep your existing installation folder intact.
 
-### Privacy and usage statistics
+### Usage statistics
 
-To measure usage, Sonolbot counts **successful control panel startup requests** by day. Repeated starts on the same device count separately.
-
-- These totals contain no messages, user IDs, IP addresses or work durations. Cloudflare access logs may include IP addresses, request times and paths.
-- On versions with this setting, you can disable startup requests under **Operations / Logs → Usage statistics**.
+To gauge how widely Sonolbot is used, we count only control panel startup requests. We store no personally identifiable information in these statistics. Cloudflare access logs may include IP addresses and other request details. On supported versions, you can turn off these requests in settings.
 
 ## 1. Open the control panel
 
